@@ -1,0 +1,308 @@
+[
+  {
+    "text": "把奶酪放入黑碗",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK cheese\nCARRY cheese bowl\nSETDOWN cheese bowl",
+    "plan": [
+      [
+        "place",
+        "cheese",
+        "bowl"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "把黑碗放在盘子上",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bowl\nCARRY bowl plate\nSETDOWN bowl plate",
+    "plan": [
+      [
+        "place",
+        "bowl",
+        "plate"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "把盘子推到炉灶前",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PUSH plate",
+    "plan": [
+      [
+        "park",
+        "bowl"
+      ],
+      [
+        "park",
+        "cheese",
+        "flank"
+      ],
+      [
+        "push",
+        "plate"
+      ]
+    ],
+    "expanded": null
+  },
+  {
+    "text": "打开柜子的第二层抽屉",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "OPEN middle",
+    "plan": [
+      [
+        "open",
+        "middle"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "打开第一层抽屉并把黑碗放进去",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "OPEN top\nPICK bowl\nCARRY bowl top\nSETDOWN bowl top\nCLOSE top",
+    "error": "无法安全关上抽屉，请检查物品高度或操作顺序"
+  },
+  {
+    "text": "把黑碗放在炉灶上",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bowl\nCARRY bowl stove\nSETDOWN bowl stove",
+    "plan": [
+      [
+        "place",
+        "bowl",
+        "stove"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "把黑碗放到柜顶",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bowl\nCARRY bowl cabinet\nSETDOWN bowl cabinet",
+    "plan": [
+      [
+        "place",
+        "bowl",
+        "cabinet"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "把酒瓶放上酒架",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "RACK bottle",
+    "plan": [
+      [
+        "rack",
+        "bottle"
+      ]
+    ],
+    "expanded": null
+  },
+  {
+    "text": "把酒瓶放到柜顶",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bottle\nCARRY bottle cabinet\nSETDOWN bottle cabinet",
+    "plan": [
+      [
+        "place",
+        "bottle",
+        "cabinet"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "打开炉灶",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "STOVE on",
+    "plan": [
+      [
+        "stove",
+        "on"
+      ]
+    ],
+    "expanded": null
+  },
+  {
+    "text": "拿起酒瓶抬高8厘米，等一秒放回原位",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bottle 8\nWAIT 1\nRETURN bottle",
+    "plan": [
+      [
+        "lift",
+        "bottle",
+        "8"
+      ],
+      [
+        "wait",
+        "1"
+      ],
+      [
+        "return",
+        "bottle"
+      ]
+    ],
+    "expanded": null
+  },
+  {
+    "text": "把酒瓶移到盘子上方，不要松开",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bottle\nCARRY bottle plate",
+    "plan": [
+      [
+        "lift",
+        "bottle"
+      ],
+      [
+        "carry",
+        "bottle",
+        "plate"
+      ]
+    ],
+    "expanded": null
+  },
+  {
+    "text": "打开炉灶，等一秒，再关闭炉灶",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "STOVE on\nWAIT 1\nSTOVE off",
+    "plan": [
+      [
+        "stove",
+        "on"
+      ],
+      [
+        "wait",
+        "1"
+      ],
+      [
+        "stove",
+        "off"
+      ]
+    ],
+    "expanded": null
+  },
+  {
+    "text": "把奶酪放在盘子上，酒瓶放在炉灶上",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK cheese\nCARRY cheese plate\nSETDOWN cheese plate\nPICK bottle\nCARRY bottle stove\nSETDOWN bottle stove",
+    "plan": [
+      [
+        "place",
+        "bottle",
+        "stove"
+      ],
+      [
+        "place",
+        "cheese",
+        "plate"
+      ]
+    ],
+    "expanded": 3
+  },
+  {
+    "text": "拿起酒瓶，在盘子上方停两秒再放下，检查是否放稳",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bottle\nCARRY bottle plate\nWAIT 2\nSETDOWN bottle plate\nCHECK bottle plate",
+    "plan": [
+      [
+        "lift",
+        "bottle"
+      ],
+      [
+        "carry",
+        "bottle",
+        "plate"
+      ],
+      [
+        "wait",
+        "2"
+      ],
+      [
+        "setdown",
+        "bottle",
+        "plate"
+      ],
+      [
+        "check",
+        "bottle",
+        "plate"
+      ]
+    ],
+    "expanded": null,
+    "result": "empty gripper, bottle on plate, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "ops": [
+      "LOCATE",
+      "APPROACH",
+      "DESCEND",
+      "CLAMP",
+      "RAISE",
+      "SITE",
+      "TRANSPORT",
+      "WAIT",
+      "SITE",
+      "TRANSPORT",
+      "LOWER",
+      "RELEASE",
+      "WITHDRAW",
+      "VERIFY",
+      "CHECK"
+    ]
+  },
+  {
+    "text": "把酒瓶放回桌面",
+    "scene": "empty gripper, bottle on plate, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PICK bottle\nCARRY bottle table\nSETDOWN bottle table",
+    "plan": [
+      [
+        "place",
+        "bottle",
+        "table"
+      ]
+    ],
+    "expanded": 1,
+    "result": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "ops": [
+      "SITE",
+      "LOCATE",
+      "APPROACH",
+      "DESCEND",
+      "CLAMP",
+      "RAISE",
+      "TRANSPORT",
+      "LOWER",
+      "RELEASE",
+      "WITHDRAW",
+      "VERIFY"
+    ]
+  },
+  {
+    "text": "把酒瓶放上酒架",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "RACK bottle",
+    "plan": [
+      [
+        "rack",
+        "bottle"
+      ]
+    ],
+    "expanded": null,
+    "result": "empty gripper, bottle on rack, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "ops": [
+      "LOCATE",
+      "APPROACH",
+      "DESCEND",
+      "CLAMP",
+      "RAISE",
+      "RACK_IK",
+      "TILT",
+      "SEAT",
+      "RELEASE",
+      "RACK_EXIT",
+      "RACK_CHECK"
+    ]
+  }
+]

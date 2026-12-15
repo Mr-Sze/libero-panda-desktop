@@ -1,0 +1,20 @@
+expanded [(0, 'LOCATE'), (0, 'APPROACH'), (0, 'DESCEND'), (0, 'CLAMP'), (0, 'RAISE'), (1, 'SITE'), (1, 'TRANSPORT'), (2, 'WAIT'), (3, 'SITE'), (3, 'TRANSPORT'), (3, 'LOWER'), (3, 'RELEASE'), (3, 'WITHDRAW'), (3, 'VERIFY'), (4, 'CHECK')]
+paused 元操作完成   ·   APPROACH 11
+paused 元操作完成   ·   DESCEND 52
+paused 元操作完成   ·   CLAMP 72
+paused 元操作完成   ·   RAISE 118
+paused 元操作完成   ·   SITE 118
+paused 元操作完成   ·   TRANSPORT 190
+paused 元操作完成   ·   WAIT 230
+paused 元操作完成   ·   SITE 230
+paused 元操作完成   ·   TRANSPORT 230
+paused 元操作完成   ·   LOWER 261
+paused 元操作完成   ·   RELEASE 278
+paused 元操作完成   ·   WITHDRAW 299
+paused 元操作完成   ·   VERIFY 311
+done 条件检查通过 311
+PASS UI atom 311
+PASS cleared
+[['park', 'bowl'], ['park', 'cheese', 'flank'], ['push', 'plate']]
+done 盘子已推到炉灶前 1170
+PASS plate

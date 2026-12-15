@@ -1,0 +1,336 @@
+{
+  "source": "Recorded Qwen3.5-9B instructions replayed with fresh LIBERO Goal scenes and original goal predicates",
+  "results": [
+    {
+      "task": 0,
+      "scene_index": 1,
+      "goal": "put the cream cheese in the bowl",
+      "instruction": "把奶酪放入黑碗",
+      "model_output": "PICK cheese\nCARRY cheese bowl\nSETDOWN cheese bowl",
+      "cycles": 315,
+      "passed": true,
+      "steps": [
+        [
+          "place",
+          "cheese",
+          "bowl"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 1,
+      "scene_index": 1,
+      "goal": "put the bowl on the plate",
+      "instruction": "把黑碗放在盘子上",
+      "model_output": "PICK bowl\nCARRY bowl plate\nSETDOWN bowl plate",
+      "cycles": 329,
+      "passed": true,
+      "steps": [
+        [
+          "place",
+          "bowl",
+          "plate"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 2,
+      "scene_index": 1,
+      "goal": "push the plate to the front of the stove",
+      "instruction": "把盘子推到炉灶前",
+      "model_output": "PUSH plate",
+      "cycles": 1195,
+      "passed": true,
+      "steps": [
+        [
+          "park",
+          "bowl"
+        ],
+        [
+          "park",
+          "cheese",
+          "flank"
+        ],
+        [
+          "push",
+          "plate"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY",
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY",
+        "EDGE",
+        "SLIDE",
+        "PLATE_CHECK"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 3,
+      "scene_index": 1,
+      "goal": "open the middle drawer of the cabinet",
+      "instruction": "打开柜子的第二层抽屉",
+      "model_output": "OPEN middle",
+      "cycles": 186,
+      "passed": true,
+      "steps": [
+        [
+          "open",
+          "middle"
+        ]
+      ],
+      "operations": [
+        "HANDLE",
+        "HOOK",
+        "PULL",
+        "UNHOOK",
+        "SLIDE_CHECK"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 4,
+      "scene_index": 1,
+      "goal": "open the top drawer and put the bowl inside",
+      "instruction": "打开第一层抽屉并把黑碗放进去",
+      "model_output": "OPEN top\nPICK bowl\nCARRY bowl top\nSETDOWN bowl top\nCLOSE top",
+      "cycles": 974,
+      "passed": true,
+      "steps": [
+        [
+          "park",
+          "bowl"
+        ],
+        [
+          "open",
+          "top"
+        ],
+        [
+          "place",
+          "bowl",
+          "top"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY",
+        "HANDLE",
+        "HOOK",
+        "PULL",
+        "UNHOOK",
+        "SLIDE_CHECK",
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 5,
+      "scene_index": 1,
+      "goal": "put the bowl on the stove",
+      "instruction": "把黑碗放在炉灶上",
+      "model_output": "PICK bowl\nCARRY bowl stove\nSETDOWN bowl stove",
+      "cycles": 344,
+      "passed": true,
+      "steps": [
+        [
+          "place",
+          "bowl",
+          "stove"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 6,
+      "scene_index": 1,
+      "goal": "put the bowl on top of the cabinet",
+      "instruction": "把黑碗放到柜顶",
+      "model_output": "PICK bowl\nCARRY bowl cabinet\nSETDOWN bowl cabinet",
+      "cycles": 394,
+      "passed": true,
+      "steps": [
+        [
+          "place",
+          "bowl",
+          "cabinet"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 7,
+      "scene_index": 1,
+      "goal": "put the wine bottle on the rack",
+      "instruction": "把酒瓶放上酒架",
+      "model_output": "RACK bottle",
+      "cycles": 355,
+      "passed": true,
+      "steps": [
+        [
+          "rack",
+          "bottle"
+        ]
+      ],
+      "operations": [
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "RACK_IK",
+        "TILT",
+        "SEAT",
+        "RELEASE",
+        "RACK_EXIT",
+        "RACK_CHECK"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 8,
+      "scene_index": 1,
+      "goal": "put the wine bottle on top of the cabinet",
+      "instruction": "把酒瓶放到柜顶",
+      "model_output": "PICK bottle\nCARRY bottle cabinet\nSETDOWN bottle cabinet",
+      "cycles": 352,
+      "passed": true,
+      "steps": [
+        [
+          "place",
+          "bottle",
+          "cabinet"
+        ]
+      ],
+      "operations": [
+        "SITE",
+        "LOCATE",
+        "APPROACH",
+        "DESCEND",
+        "CLAMP",
+        "RAISE",
+        "TRANSPORT",
+        "LOWER",
+        "RELEASE",
+        "WITHDRAW",
+        "VERIFY"
+      ],
+      "matches_preview": true
+    },
+    {
+      "task": 9,
+      "scene_index": 1,
+      "goal": "turn on the stove",
+      "instruction": "打开炉灶",
+      "model_output": "STOVE on",
+      "cycles": 265,
+      "passed": true,
+      "steps": [
+        [
+          "stove",
+          "on"
+        ]
+      ],
+      "operations": [
+        "DIAL",
+        "PINCH",
+        "TWIST",
+        "LEAVE",
+        "POWER_CHECK"
+      ],
+      "matches_preview": true
+    }
+  ]
+}

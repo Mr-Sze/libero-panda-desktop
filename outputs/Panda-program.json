@@ -1,0 +1,106 @@
+{
+  "request": "拿起酒瓶，在盘子上方停两秒再放下，检查是否放稳",
+  "model_output": "PICK bottle\nCARRY bottle plate\nWAIT 2\nSETDOWN bottle plate\nCHECK bottle plate",
+  "plan": [
+    [
+      "lift",
+      "bottle"
+    ],
+    [
+      "carry",
+      "bottle",
+      "plate"
+    ],
+    [
+      "wait",
+      "2"
+    ],
+    [
+      "setdown",
+      "bottle",
+      "plate"
+    ],
+    [
+      "check",
+      "bottle",
+      "plate"
+    ]
+  ],
+  "primitives": [
+    {
+      "step": 1,
+      "operation": "LOCATE",
+      "label": "读取目标与支撑面"
+    },
+    {
+      "step": 1,
+      "operation": "APPROACH",
+      "label": "预抓取接近"
+    },
+    {
+      "step": 1,
+      "operation": "DESCEND",
+      "label": "下降到抓点"
+    },
+    {
+      "step": 1,
+      "operation": "CLAMP",
+      "label": "闭合夹爪"
+    },
+    {
+      "step": 1,
+      "operation": "RAISE",
+      "label": "抬升并确认夹持"
+    },
+    {
+      "step": 2,
+      "operation": "SITE",
+      "label": "选择落点"
+    },
+    {
+      "step": 2,
+      "operation": "TRANSPORT",
+      "label": "持物搬运"
+    },
+    {
+      "step": 3,
+      "operation": "WAIT",
+      "label": "定时保持"
+    },
+    {
+      "step": 4,
+      "operation": "SITE",
+      "label": "选择落点"
+    },
+    {
+      "step": 4,
+      "operation": "TRANSPORT",
+      "label": "持物搬运"
+    },
+    {
+      "step": 4,
+      "operation": "LOWER",
+      "label": "对准并下降"
+    },
+    {
+      "step": 4,
+      "operation": "RELEASE",
+      "label": "松爪"
+    },
+    {
+      "step": 4,
+      "operation": "WITHDRAW",
+      "label": "撤离"
+    },
+    {
+      "step": 4,
+      "operation": "VERIFY",
+      "label": "检查落点及稳定性"
+    },
+    {
+      "step": 5,
+      "operation": "CHECK",
+      "label": "检查条件"
+    }
+  ]
+}

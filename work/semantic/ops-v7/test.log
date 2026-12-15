@@ -1,0 +1,72 @@
+PASS 将瓶子放在柜子第一层 open top,place bottle top
+PASS 将瓶子放在柜子第一层 place bottle top
+PASS 把酒瓶收进第一格 return bottle,open top,place bottle top
+PASS 把酒瓶放到柜顶 place bottle cabinet
+PASS 把酒瓶放进第一层 None
+PASS 把酒瓶放进第一层 None
+PASS 把酒瓶放进第一层 None
+PASS 把酒瓶放进第一层再关上 None
+PASS 把酒瓶放进第一层再关上 None
+PASS 把酒瓶放进第一层，不要关上抽屉 open top,place bottle top
+PASS 把酒瓶放进第一层，不要关上抽屉 None
+PASS 把黑碗放入第一层 park bowl,open top,place bowl top
+PASS 将第二层的奶酪放回桌上 open middle,place cheese table
+PASS 把酒瓶从第1层放到第2层 park bottle,close top,open middle,place bottle middle
+PASS 把奶酪放到第二层，再关上 open middle,place cheese middle,close middle
+PASS 只开第一层，不碰碗 open top
+PASS 关上第一层 None
+PASS 把酒瓶放进抽屉 None
+PASS 把东西放在架子上 None
+PASS 把苹果放到盘子上 None
+PASS 把酒瓶放在盘子上 place cheese table,place bottle plate
+PASS 把酒瓶放在盘子上，不动奶酪 None
+PASS 腾空盘子 place cheese table
+PASS 腾空盘子，别动奶酪 place bottle table
+PASS 把奶酪和酒瓶互换位置 place cheese table,place bottle plate,place cheese stove
+PASS 把奶酪和酒瓶互换位置 None
+PASS 把奶酪收进任意能关上的抽屉 open top,place cheese top,close top
+PASS 把奶酪收进任意能关上的抽屉 place cheese middle,close middle
+PASS 把酒瓶收进任意能关上的抽屉 None
+PASS 先把奶酪放上盘子，然后把它放到炉灶上 place cheese plate,place cheese stove
+PASS 把奶酪和酒瓶都放到盘子上 None
+PASS 把奶酪放进第一层后再关好 open top,place cheese top,close top
+PASS 腾空第一层抽屉 open top,park cheese
+PASS 拿起酒瓶 open top,lift bottle
+PASS 拿起酒瓶 None
+PASS 把酒瓶放在盘子上 None
+PASS 只打开柜子第一层，别动碗 open top
+PASS 把奶酪收进任意能关上的抽屉 close middle
+PASS alternate drawer [['open', 'middle'], ['place', 'cheese', 'middle'], ['close', 'middle']]
+PASS alternative exchange
+PASS 拿起酒瓶，在盘子上方停两秒再放下，检查是否放稳 lift bottle,carry bottle plate,wait 2,setdown bottle plate,check bottle plate
+PASS 把瓶子移到盘子上方，不要松开 lift bottle,carry bottle plate
+PASS 把瓶子移到盘子上方，不要松开 None
+PASS 抓起酒瓶抬高8厘米，停一秒再放回原位 lift bottle 8,wait 1,return bottle
+PASS 移到奶酪上方，顺时针转30度，再回到待命位置 above cheese,yaw -30,home
+PASS 将瓶子放在柜子第一层 open top,place bottle top
+PASS 打开炉灶，等待一秒，再关闭炉灶 stove on,wait 1,stove off
+PASS 把瓶子放到炉灶上 None
+PASS 关闭炉灶 None
+PASS 等待十秒 None
+PASS 拿起奶酪 None
+PASS 拿起苹果 None
+PASS 转两圈 None
+PASS 拿起酒瓶 None
+PASS 挪动奶酪 None
+PASS 打开第一层 None
+PASS 把夹爪合上 grip close
+PASS 把奶酪向左挪5厘米 offset cheese left 5
+PASS 打开第一层抽屉并把黑碗放进去 park bowl,open top,place bowl top
+PASS 拿起酒瓶，在第一层上方停2秒再放下 open top,lift bottle,carry bottle top,wait 2,setdown bottle top
+PASS 把酒瓶放上酒架 rack bottle
+PASS 把酒瓶从酒架上拿下来 None
+PASS 把酒瓶放到柜顶 None
+PASS 把奶酪收进任意能关上的抽屉，等一秒再回待命位 open top,place cheese top,close top,wait 1,home
+PASS 清空盘子，等半秒 place cheese table,wait 0.5
+PASS 把酒瓶放到第一层后等1秒并检查放置 open top,place bottle top,wait 1,check bottle top
+PASS 等一秒 None
+PASS 等待2秒再等三秒 None
+PASS 顺时针转30度 None
+PASS 逆时针转30度 None
+PASS 逆时针转30度 yaw 30
+PASS retry with terminal steps

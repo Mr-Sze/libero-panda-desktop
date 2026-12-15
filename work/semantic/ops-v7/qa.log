@@ -1,0 +1,51 @@
+{'gpu': 'NVIDIA GeForce RTX 3060 Laptop GPU', 'layers': 32, 'model': 'Qwen3.5-9B', 'vision_gpu': True}
+将瓶子放在柜子第一层
+PICK bottle/CARRY bottle top/SETDOWN bottle top => [['open', 'top'], ['place', 'bottle', 'top']] 2
+把奶酪收进任意能关上的抽屉
+STOW cheese => [['open', 'top'], ['place', 'cheese', 'top'], ['close', 'top']] 5
+打开炉灶
+STOVE on => [['stove', 'on']] None
+把炉灶关掉
+STOVE off => [['stove', 'off']] None
+只开第一层抽屉，别碰碗
+OPEN top/KEEP bowl => [['open', 'top']] 1
+把奶酪放在盘子上，酒瓶放在炉灶上
+PICK cheese/CARRY cheese plate/SETDOWN cheese plate/PICK bottle/CARRY bottle stove/SETDOWN bottle stove => [['place', 'bottle', 'stove'], ['place', 'cheese', 'plate']] 3
+把奶酪和酒瓶互换位置
+PICK bottle/CARRY bottle table/SETDOWN bottle table/PICK cheese/CARRY cheese table/SETDOWN cheese table/SWAP bottle cheese -- 交换要求两个物品位于不同支撑面，且均可单独抓取
+拿起苹果
+STOP -- 未识别完整任务或包含不支持的操作
+把奶酪向左挪五厘米
+OFFSET cheese left 5 => [['offset', 'cheese', 'left', '5']] None
+先打开中层抽屉，再关上
+OPEN middle/CLOSE middle => [['open', 'middle'], ['close', 'middle']] 2
+把黑碗放在盘子上
+PICK bowl/CARRY bowl plate/SETDOWN bowl plate => [['place', 'bowl', 'plate']] 1
+把奶酪放到黑碗里
+PICK cheese/CARRY cheese bowl/SETDOWN cheese bowl => [['place', 'cheese', 'bowl']] 1
+抓起酒瓶抬高8厘米，停一秒再放回原位
+PICK bottle 8/WAIT 1/SETDOWN bottle table => [['lift', 'bottle', '8'], ['wait', '1'], ['setdown', 'bottle', 'table']] None
+把瓶子移到盘子上方，不要松开
+PICK bottle/CARRY bottle plate -- 请将带限制的整理目标与逐步控制分开输入
+移到奶酪上方，顺时针转30度，再回到待命位置
+ABOVE cheese/YAW -30/HOME => [['above', 'cheese'], ['yaw', '-30'], ['home']] None
+把盘子推到炉灶前
+PUSH plate => [['park', 'cheese'], ['push', 'plate']] None
+拿起酒瓶，在盘子上方停两秒再放下，检查是否放稳
+PICK bottle/CARRY bottle plate/WAIT 2/SETDOWN bottle plate/CHECK bottle plate => [['lift', 'bottle'], ['carry', 'bottle', 'plate'], ['wait', '2'], ['setdown', 'bottle', 'plate'], ['check', 'bottle', 'plate']] None
+executed 118 ['lift', 'bottle'] holding bottle, cheese on table, bowl on table, top closed, middle closed, bottom closed
+executed 72 ['carry', 'bottle', 'plate'] holding bottle, cheese on table, bowl on table, top closed, middle closed, bottom closed
+executed 40 ['wait', '2'] holding bottle, cheese on table, bowl on table, top closed, middle closed, bottom closed
+executed 81 ['setdown', 'bottle', 'plate'] empty gripper, bottle on plate, cheese on table, bowl on table, top closed, middle closed, bottom closed
+executed 0 ['check', 'bottle', 'plate'] empty gripper, bottle on plate, cheese on table, bowl on table, top closed, middle closed, bottom closed
+PASS 拿起酒瓶，在盘子上方停两秒再放下，检查是否放稳
+把酒瓶放回桌面
+PICK bottle/CARRY bottle table/SETDOWN bottle table => [['place', 'bottle', 'table']] 1
+executed 266 ['place', 'bottle', 'table'] empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed
+PASS 把酒瓶放回桌面
+打开炉灶，等待一秒，再关闭炉灶
+STOVE on/WAIT 1/STOVE off => [['stove', 'on'], ['wait', '1'], ['stove', 'off']] None
+executed 277 ['stove', 'on'] empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed
+executed 20 ['wait', '1'] empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed
+executed 262 ['stove', 'off'] empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed
+PASS 打开炉灶，等待一秒，再关闭炉灶

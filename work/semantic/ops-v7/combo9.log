@@ -1,0 +1,10 @@
+{'gpu': 'NVIDIA GeForce RTX 3060 Laptop GPU', 'layers': 32, 'model': 'Qwen3.5-9B', 'vision_gpu': True}
+把奶酪收进任意能关上的抽屉，等一秒后回到待命位 'STOW cheese\nWAIT 1\nHOME'
+[['open', 'top'], ['place', 'cheese', 'top'], ['close', 'top'], ['wait', '1'], ['home']]
+把酒瓶放进第一层抽屉，等两秒，检查酒瓶是否在第一层 'PICK bottle\nCARRY bottle top\nSETDOWN bottle top\nWAIT 2\nCHECK bottle top'
+[['open', 'top'], ['place', 'bottle', 'top'], ['wait', '2'], ['check', 'bottle', 'top']]
+['open', 'top'] 185 empty gripper, bottle on table, cheese on table, bowl on table, top open, middle closed, bottom closed
+['place', 'bottle', 'top'] 343 empty gripper, bottle inside drawer top, cheese on table, bowl on table, top open, middle closed, bottom closed
+['wait', '2'] 40 empty gripper, bottle inside drawer top, cheese on table, bowl on table, top open, middle closed, bottom closed
+['check', 'bottle', 'top'] 0 empty gripper, bottle inside drawer top, cheese on table, bowl on table, top open, middle closed, bottom closed
+PASS 把酒瓶放进第一层抽屉，等两秒，检查酒瓶是否在第一层 18

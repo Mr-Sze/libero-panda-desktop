@@ -1,0 +1,23 @@
+1 lift bottle 118  None table table
+1 carry bottle plate 72  None table table
+1 wait 2 40  None table table
+1 setdown bottle plate 81 酒瓶已放稳在盘子 plate table table
+1 check bottle plate 0 条件检查通过 plate table table
+1 home 50  plate table table
+1 open top 185  table table table
+1 place bottle top 343 酒瓶已放进第一层抽屉，保持打开 top table table
+1 park bottle 326 酒瓶已放稳在桌面 table table table
+1 close top 168  table table table
+1 open middle 184  table table table
+1 place bottle middle 397 酒瓶已放进第二层抽屉，保持打开 middle table table
+1 stove on 265 炉灶已打开 table table table
+1 wait 1 20  table table table
+1 stove off 262 炉灶已关闭 table table table
+1 above cheese 49  table table table
+1 yaw 30 19  table table table
+1 move up 3 8  table table table
+1 wait 1 20  table table table
+1 home 43  table table table
+1 place cheese plate 353 奶酪已放稳在盘子 table plate table
+1 place cheese table 317 奶酪已放稳在桌面 table table table
+1 place cheese bowl 275 奶酪已放稳在黑碗 table bowl table
