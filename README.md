@@ -1,4 +1,4 @@
-# Panda Desktop · LIBERO + Franka Panda
+# LIBERO + Franka Panda完成桌面任务
 
 Windows x64 本地仿真快照，版本 **v7.0.0**。包含 Qwen3.5-9B 语义控制、手动单臂和双臂、SmolVLA-LIBERO。运行时无需外部模型服务。使用仿真物体状态与相机画面，未连接实体机器人。
 
