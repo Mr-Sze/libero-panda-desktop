@@ -4,8 +4,7 @@ Windows x64 本地仿真快照，版本 **v7.0.0**。包含 Qwen3.5-9B 语义控
 
 [完整版本和附件](https://github.com/Mr-Sze/libero-panda-desktop/releases/tag/v7.0.0) · [语义控制说明](outputs/Panda-语义控制说明.md) · [示例录像](outputs/Panda-primitives.mp4) · [元操作目录](outputs/Panda-operations.json) · [实测任务数据](outputs/Panda-Goal-tests.json)
 
-## 在另一台 Windows 电脑上恢复
-
+## Windows复现
 建议使用 Windows 11 x64、16 GB 或更多内存、支持 OpenGL 的显卡、短且可写的 NTFS 路径，例如 `D:\Panda`。完整恢复预留 **35 GB** 磁盘空间，包含下载缓存、拼接临时文件和解压后的程序。请安装对应显卡驱动。原机为 NVIDIA RTX 3060 Laptop 6 GB。语义控制使用 Vulkan 并可尝试 CPU 回退，SmolVLA 需要能运行 PyTorch cu126 的 NVIDIA CUDA 显卡。两个模型请分开运行。
 
 ### 方式一 · 从私有 GitHub 仓库恢复
