@@ -1,0 +1,40 @@
+PASS 将瓶子放在柜子第一层 open top,place bottle top
+PASS 将瓶子放在柜子第一层 place bottle top
+PASS 把酒瓶收进第一格 return bottle,open top,place bottle top
+PASS 把酒瓶放到柜顶 place bottle cabinet
+PASS 把酒瓶放进第一层 None
+PASS 把酒瓶放进第一层 None
+PASS 把酒瓶放进第一层 None
+PASS 把酒瓶放进第一层再关上 None
+PASS 把酒瓶放进第一层再关上 None
+PASS 把酒瓶放进第一层，不要关上抽屉 open top,place bottle top
+PASS 把酒瓶放进第一层，不要关上抽屉 None
+PASS 把黑碗放入第一层 park bowl,open top,place bowl top
+PASS 将第二层的奶酪放回桌上 open middle,place cheese table
+PASS 把酒瓶从第1层放到第2层 park bottle,close top,open middle,place bottle middle
+PASS 把奶酪放到第二层，再关上 open middle,place cheese middle,close middle
+PASS 只开第一层，不碰碗 open top
+PASS 关上第一层 None
+PASS 把酒瓶放进抽屉 None
+PASS 把东西放在架子上 None
+PASS 把苹果放到盘子上 None
+PASS 把酒瓶放在盘子上 place cheese table,place bottle plate
+PASS 把酒瓶放在盘子上，不动奶酪 None
+PASS 腾空盘子 place cheese table
+PASS 腾空盘子，别动奶酪 place bottle table
+PASS 把奶酪和酒瓶互换位置 place cheese table,place bottle plate,place cheese stove
+PASS 把奶酪和酒瓶互换位置 None
+PASS 把奶酪收进任意能关上的抽屉 open top,place cheese top,close top
+PASS 把奶酪收进任意能关上的抽屉 place cheese middle,close middle
+PASS 把酒瓶收进任意能关上的抽屉 None
+PASS 先把奶酪放上盘子，然后把它放到炉灶上 place cheese plate,place cheese stove
+PASS 把奶酪和酒瓶都放到盘子上 None
+PASS 把奶酪放进第一层后再关好 open top,place cheese top,close top
+PASS 腾空第一层抽屉 open top,park cheese
+PASS 拿起酒瓶 open top,lift bottle
+PASS 拿起酒瓶 None
+PASS 把酒瓶放在盘子上 None
+PASS 只打开柜子第一层，别动碗 open top
+PASS 把奶酪收进任意能关上的抽屉 close middle
+PASS alternate drawer [['open', 'middle'], ['place', 'cheese', 'middle'], ['close', 'middle']]
+PASS alternative exchange

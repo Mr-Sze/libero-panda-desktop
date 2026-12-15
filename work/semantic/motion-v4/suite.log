@@ -1,0 +1,27 @@
+1 open top 185  table table table
+1 place bottle top 343 酒瓶已放进第一层抽屉，保持打开 top table table
+1 place bottle table 309 酒瓶已放稳在桌面 table table table
+1 close top 168  table table table
+1 open middle 186  table table table
+1 place cheese middle 454 奶酪已放进第二层抽屉 table middle table
+1 close middle 163  table middle table
+1 open middle 184  table middle table
+1 place cheese table 390 奶酪已放稳在桌面 table table table
+1 park bowl 337 黑碗已放稳在桌面 table table table
+1 open top 191  table table table
+1 place bowl top 399 黑碗已放进第一层抽屉 table table top
+1 close top 161  table table top
+1 open top 183  table table top
+FAIL place bowl table 下降至抓取点 七关节路径不可达或有碰撞 wooden_cabinet_1_g14 / gripper0_finger2_collision work/semantic/motion-v4\panda_joints.py", line 230, in go
+    if not path:raise Blocked('七关节路径不可达或有碰撞')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+semantic_workspace.Blocked: 七关节路径不可达或有碰撞
+
+1 open top 185  table table table
+1 place cheese top 427 奶酪已放进第一层抽屉 table top table
+1 close top 161  table top table
+1 open top 183  table top table
+1 place cheese table 348 奶酪已放稳在桌面 table table table
+1 open middle 186  table table table
+1 place bottle middle 373 酒瓶已放进第二层抽屉，保持打开 middle table table
+1 place bottle table 324 酒瓶已放稳在桌面 table table table

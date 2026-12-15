@@ -1,0 +1,158 @@
+[
+  {
+    "text": "将瓶子放在柜子第一层",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PLACE bottle top",
+    "plan": [
+      [
+        "open",
+        "top"
+      ],
+      [
+        "place",
+        "bottle",
+        "top"
+      ]
+    ],
+    "expanded": 2
+  },
+  {
+    "text": "把奶酪放在盘子上，酒瓶放在炉灶上",
+    "scene": "empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PLACE cheese plate\nPLACE bottle stove",
+    "plan": [
+      [
+        "place",
+        "bottle",
+        "stove"
+      ],
+      [
+        "place",
+        "cheese",
+        "plate"
+      ]
+    ],
+    "expanded": 3,
+    "result": "empty gripper, bottle on stove, cheese on plate, bowl on table, top closed, middle closed, bottom closed"
+  },
+  {
+    "text": "把酒瓶放到盘子上",
+    "scene": "empty gripper, bottle on stove, cheese on plate, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PLACE bottle plate",
+    "plan": [
+      [
+        "place",
+        "cheese",
+        "table"
+      ],
+      [
+        "place",
+        "bottle",
+        "plate"
+      ]
+    ],
+    "expanded": 3
+  },
+  {
+    "text": "把盘子腾空，别动奶酪",
+    "scene": "empty gripper, bottle on stove, cheese on plate, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "CLEAR plate\nKEEP cheese",
+    "error": "无法在保持指定物品或抽屉不动的条件下完成任务"
+  },
+  {
+    "text": "清空炉灶",
+    "scene": "empty gripper, bottle on stove, cheese on plate, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "CLEAR stove",
+    "plan": [
+      [
+        "place",
+        "bottle",
+        "table"
+      ]
+    ],
+    "expanded": 1
+  },
+  {
+    "text": "把瓶子放在盘子上，奶酪放在炉灶上",
+    "scene": "empty gripper, bottle on stove, cheese on plate, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "PLACE bottle plate\nPLACE cheese stove",
+    "plan": [
+      [
+        "place",
+        "cheese",
+        "table"
+      ],
+      [
+        "place",
+        "bottle",
+        "plate"
+      ],
+      [
+        "place",
+        "cheese",
+        "stove"
+      ]
+    ],
+    "expanded": 6
+  },
+  {
+    "text": "把酒瓶和奶酪互换位置",
+    "scene": "empty gripper, bottle on stove, cheese on plate, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "SWAP bottle cheese",
+    "plan": [
+      [
+        "place",
+        "cheese",
+        "table"
+      ],
+      [
+        "place",
+        "bottle",
+        "plate"
+      ],
+      [
+        "place",
+        "cheese",
+        "stove"
+      ]
+    ],
+    "expanded": 6,
+    "result": "empty gripper, bottle on plate, cheese on stove, bowl on table, top closed, middle closed, bottom closed"
+  },
+  {
+    "text": "腾空盘子，别动奶酪",
+    "scene": "empty gripper, bottle on plate, cheese on stove, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "CLEAR plate\nKEEP cheese",
+    "plan": [
+      [
+        "place",
+        "bottle",
+        "table"
+      ]
+    ],
+    "expanded": 1,
+    "result": "empty gripper, bottle on table, cheese on stove, bowl on table, top closed, middle closed, bottom closed"
+  },
+  {
+    "text": "把奶酪收进任意能关上的抽屉",
+    "scene": "empty gripper, bottle on table, cheese on stove, bowl on table, top closed, middle closed, bottom closed",
+    "raw": "STOW cheese",
+    "plan": [
+      [
+        "open",
+        "top"
+      ],
+      [
+        "place",
+        "cheese",
+        "top"
+      ],
+      [
+        "close",
+        "top"
+      ]
+    ],
+    "expanded": 8,
+    "result": "empty gripper, bottle on table, cheese inside drawer top, bowl on table, top closed, middle closed, bottom closed"
+  }
+]

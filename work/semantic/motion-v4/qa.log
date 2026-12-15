@@ -1,0 +1,29 @@
+{'gpu': 'NVIDIA GeForce RTX 3060 Laptop GPU', 'layers': 32, 'model': 'Qwen3.5-9B', 'vision_gpu': True} seconds 27.48399999999674
+将瓶子放在柜子第一层 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE bottle top', 'ms': 4265, 'usage': {'completion_tokens': 4, 'prompt_tokens': 909, 'total_tokens': 913, 'prompt_tokens_details': {'cached_tokens': 0}}}
+{'text': '将瓶子放在柜子第一层', 'state': 'empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed', 'response': {'plan': 'PLACE bottle top', 'ms': 4265, 'usage': {'completion_tokens': 4, 'prompt_tokens': 909, 'total_tokens': 913, 'prompt_tokens_details': {'cached_tokens': 0}}}, 'expanded': [['open', 'top'], ['place', 'bottle', 'top']], 'bottle': [-0.026510323662312027, -0.09191595117264291, 1.0630398427715255], 'held': None, 'claw': 0.07989357000274194, 'bottle_dz': 0.16417916486180195}
+PASS bottle inside, upright, stable, touching floor
+关上第一层抽屉 empty gripper, bottle on top, cheese on table, bowl on table, top open, middle closed, bottom closed {'plan': 'CLOSE top', 'ms': 1313, 'usage': {'completion_tokens': 3, 'prompt_tokens': 907, 'total_tokens': 910, 'prompt_tokens_details': {'cached_tokens': 794}}}
+blocked 酒瓶高约 16 厘米，直立时无法关上第一层抽屉。请先取出
+把奶酪放进第二层，再关上 empty gripper, bottle on top, cheese on table, bowl on table, top open, middle closed, bottom closed {'plan': 'PLACE cheese middle\nCLOSE middle', 'ms': 1328, 'usage': {'completion_tokens': 7, 'prompt_tokens': 911, 'total_tokens': 918, 'prompt_tokens_details': {'cached_tokens': 794}}}
+blocked 酒瓶高约 16 厘米，直立时无法关上第一层抽屉。请先取出
+把酒瓶移到第二层 empty gripper, bottle on top, cheese on table, bowl on table, top open, middle closed, bottom closed {'plan': 'PLACE bottle middle', 'ms': 1172, 'usage': {'completion_tokens': 4, 'prompt_tokens': 908, 'total_tokens': 912, 'prompt_tokens_details': {'cached_tokens': 794}}}
+preview [['park', 'bottle'], ['close', 'top'], ['open', 'middle'], ['place', 'bottle', 'middle']]
+拿起苹果 empty gripper, bottle on top, cheese on table, bowl on table, top open, middle closed, bottom closed {'plan': 'STOP', 'ms': 1078, 'usage': {'completion_tokens': 2, 'prompt_tokens': 905, 'total_tokens': 907, 'prompt_tokens_details': {'cached_tokens': 794}}}
+blocked 未识别完整目标，请指定物品和位置，例如把酒瓶放进第一层
+把酒瓶取出放回桌面，然后关上第一层抽屉 empty gripper, bottle on top, cheese on table, bowl on table, top open, middle closed, bottom closed {'plan': 'PLACE bottle table\nCLOSE top', 'ms': 1328, 'usage': {'completion_tokens': 7, 'prompt_tokens': 914, 'total_tokens': 921, 'prompt_tokens_details': {'cached_tokens': 794}}}
+[['place', 'bottle', 'table'], ['close', 'top']]
+PASS retrieve and close
+把奶酪放进第二层，再关上 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE cheese middle\nCLOSE middle', 'ms': 1468, 'usage': {'completion_tokens': 7, 'prompt_tokens': 911, 'total_tokens': 918, 'prompt_tokens_details': {'cached_tokens': 794}}}
+preview [['open', 'middle'], ['place', 'cheese', 'middle'], ['close', 'middle']]
+把黑碗放进第一层 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE bowl top', 'ms': 1172, 'usage': {'completion_tokens': 4, 'prompt_tokens': 909, 'total_tokens': 913, 'prompt_tokens_details': {'cached_tokens': 794}}}
+preview [['park', 'bowl'], ['open', 'top'], ['place', 'bowl', 'top']]
+把酒瓶放进第一层并关上 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE bottle top\nCLOSE top', 'ms': 1344, 'usage': {'completion_tokens': 7, 'prompt_tokens': 910, 'total_tokens': 917, 'prompt_tokens_details': {'cached_tokens': 794}}}
+blocked 酒瓶高约 16 厘米，直立时无法关上第一层抽屉。请先取出
+把瓶子放在柜子上 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE bottle cabinet', 'ms': 1172, 'usage': {'completion_tokens': 4, 'prompt_tokens': 908, 'total_tokens': 912, 'prompt_tokens_details': {'cached_tokens': 794}}}
+preview [['place', 'bottle', 'cabinet']]
+只打开柜子第一层，别碰碗 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'OPEN top', 'ms': 1125, 'usage': {'completion_tokens': 3, 'prompt_tokens': 912, 'total_tokens': 915, 'prompt_tokens_details': {'cached_tokens': 794}}}
+preview [['open', 'top']]
+将瓶子放进第三层 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE bottle bottom', 'ms': 1235, 'usage': {'completion_tokens': 4, 'prompt_tokens': 908, 'total_tokens': 912, 'prompt_tokens_details': {'cached_tokens': 794}}}
+blocked 第三层抽屉预计开口只有 53 毫米，放不下酒瓶
+先把奶酪放到盘子上，再打开中间那层 empty gripper, bottle on table, cheese on table, bowl on table, top closed, middle closed, bottom closed {'plan': 'PLACE cheese plate\nOPEN middle', 'ms': 1344, 'usage': {'completion_tokens': 7, 'prompt_tokens': 914, 'total_tokens': 921, 'prompt_tokens_details': {'cached_tokens': 794}}}
+preview [['place', 'cheese', 'plate'], ['open', 'middle']]
